@@ -49,10 +49,10 @@
 # reasons, not one hiding the other.
 # ---------------------------------------------------------------------------
 
-FROM node:26.13.1-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS base
+FROM node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392 AS base
 WORKDIR /app
 
-FROM node:26.13.1-bookworm-slim@sha256:5df79989ed685e09f0a98019db4cebfb22fb9df1a53c0161664a011f7ff6b0f1 AS base-test
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS base-test
 WORKDIR /app
 # mongodb-memory-server's downloaded mongod binary dynamically links
 # libcurl (used internally for FTDC/telemetry HTTP calls); bookworm-slim
