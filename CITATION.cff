@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "be-chatty"
+abstract: "Fullstack social network app: Node.js/TypeScript backend with MongoDB, Redis, Socket.IO; React/Redux frontend; Terraform/AWS/CircleCI deployment "
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/be-chatty"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
